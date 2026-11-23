@@ -15,7 +15,7 @@ spec:
         - argocd.digitalwitch.online
       secretName: argocd-server-tls
   rules:
-    - host: argocd.digitalwitch.online
+    - host: argocd.jaytreats.store
       http:
         paths:
           - path: /
