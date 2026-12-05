@@ -12,7 +12,7 @@ spec:
   ingressClassName: nginx
   tls:
     - hosts:
-        - argocd.digitalwitch.online
+        - argocd.jaytreata.store
       secretName: argocd-server-tls
   rules:
     - host: argocd.jaytreats.store
