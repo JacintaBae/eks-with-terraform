@@ -17,7 +17,7 @@ terraform {
   # Remote state in S3 (encrypted, with S3-native state locking).
   # Backend blocks cannot use variables, so these values are set here directly.
   backend "s3" {
-    bucket       = "jay-cloud-terraform-bucket-296890349261"
+    bucket       = "jay-cloud-terraform-bucket-296890349261-eu-west-1-an"
     key          = "eks/terraform.tfstate"
     region       = "eu-west-1"
     encrypt      = true
