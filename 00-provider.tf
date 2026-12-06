@@ -19,7 +19,7 @@ terraform {
   backend "s3" {
     bucket       = "jay-cloud-terraform-bucket-296890349261"
     key          = "eks/terraform.tfstate"
-    region       = "eu-north-1"
+    region       = "eu-west-1"
     encrypt      = true
     use_lockfile = true
   }
