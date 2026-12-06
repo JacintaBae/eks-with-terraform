@@ -2,7 +2,7 @@ name: terraform deployment
 
 on:
   push:
-    branches: [dev]
+    branches: [main]
 
 
 permissions:
