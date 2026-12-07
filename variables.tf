@@ -5,7 +5,7 @@ variable "aws_region" {
   default     = "eu-west-1"
 }
 
-variable "cluster_name" { 
+variable "cluster_name" {
   description = "Name of the EKS cluster; also used as a prefix for related resources"
   type        = string
   default     = "jay-cloud-eks"
