@@ -183,7 +183,7 @@ variable "efs_transition_to_ia" {
 variable "kubeconfig_bucket" {
   description = "S3 bucket where the admin kubeconfig is uploaded"
   type        = string
-  default     = "jay-cloud-terraform-bucket-296890349261-eu-west-1-an "
+  default     = "jay-cloud-terraform-bucket-296890349261-eu-west-1-an"
 }
 
 variable "kubeconfig_s3_key" {
